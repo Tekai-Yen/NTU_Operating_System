@@ -1,0 +1,13 @@
+== Test thread package with public testcase part1-0 (10%) ==
+thread package with public testcase part1-0: OK (6.6s)
+== Test thread package with public testcase part1-1 (10%) ==
+thread package with public testcase part1-1: OK (0.8s)
+== Test thread package with public testcase part1-2 (10%) ==
+thread package with public testcase part1-2: OK (3.7s)
+== Test thread package with public testcase part1-3 (10%) ==
+thread package with public testcase part1-3: OK (0.9s)
+== Test thread package with public testcase part2-0 (10%) ==
+thread package with public testcase part2-0: OK (0.8s)
+== Test thread package with public testcase part2-1 (10%) ==
+thread package with public testcase part2-1: OK (0.8s)
+Score: 60/60
